@@ -1,0 +1,25 @@
+package game;
+
+public enum GameState {
+
+    MENU,
+    PLAYER_SETUP,
+    DIFFICULTY_SELECT,
+    PREPARATION,
+    PLAYING,
+    PAUSED,
+    STAGE_CLEAR,
+    FINAL_BOSS,
+    VICTORY,
+    GAME_OVER,
+    SETTINGS,
+    CREDITS,
+    PROFILE,
+    FLEET_COMMAND,
+    MANUAL,
+    BESTIARY,
+    TUTORIAL,
+    AVATAR,
+    TRAINING_ARENA
+
+}

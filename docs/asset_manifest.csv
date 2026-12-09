@@ -1,0 +1,156 @@
+kategori,file,sumber,lebar,tinggi,catatan
+player,player_ship.png,#9[0],237,243,
+player,alt_white_blue.png,#17,270,350,latar dihapus otomatis; kandidat skin/hangar
+player,alt_silver_cyan.png,#27,954,913,latar dihapus otomatis; kandidat tier Ultimate
+enemies,scout_fighter.png,#6[15],111,102,
+enemies,interceptor.png,#6[17],119,102,
+enemies,heavy_cruiser.png,#9[2],242,211,
+enemies,bomber.png,#9[4],215,218,
+enemies,phantom.png,#9[3],240,214,
+enemies,elite_guardian.png,#6[18],219,331,
+bosses,the_destroyer.png,#9[1],435,347,
+bosses,galactic_overlord.png,#6[19],238,322,
+bosses,galactic_overlord_alt_crab.png,#18,555,643,alternatif (disimpan, tidak dipakai default)
+fleet,fighter_wingman.png,#15,424,440,latar dihapus otomatis
+fleet,guardian_ship.png,#8,846,608,latar dihapus otomatis
+fleet,bomber_support.png,#11,548,754,kotak-kotak palsu dihapus otomatis
+fleet,clone_ship.png,#6[2],133,132,
+fleet,squadron_member.png,#6[3],123,131,
+fleet,squadron_support.png,#0[91],140,66,
+weapons,laser_blue_1.png,#9[7],44,89,
+weapons,laser_blue_2.png,#9[8],45,94,
+weapons,laser_blue_3.png,#9[24],43,82,
+weapons,laser_long.png,#9[5],54,231,
+weapons,plasma_bolt.png,#9[9],57,207,
+weapons,laser_split.png,#9[6],49,229,
+weapons,enemy_red_1.png,#9[10],45,99,
+weapons,enemy_red_2.png,#9[11],42,95,
+weapons,enemy_red_3.png,#9[12],35,103,
+weapons,enemy_purple_1.png,#9[13],40,173,
+weapons,enemy_purple_2.png,#9[14],39,172,
+weapons,enemy_purple_3.png,#9[15],35,74,
+weapons,enemy_orb_blue.png,#9[16],35,43,
+weapons,enemy_orb_red.png,#9[19],95,60,
+effects,explosion_01.png,#9[39],81,130,
+effects,explosion_02.png,#9[40],109,114,
+effects,explosion_03.png,#9[42],125,135,
+effects,explosion_04.png,#9[43],145,128,
+effects,explosion_05.png,#9[44],135,131,
+effects,explosion_06.png,#9[45],153,128,
+effects,flash_star.png,#9[46],121,127,
+effects,fireball.png,#9[47],124,136,
+effects,energy_burst.png,#9[48],141,132,
+effects,asteroid_1.png,#9[51],62,65,
+effects,asteroid_2.png,#9[52],64,73,
+effects,asteroid_3.png,#9[55],91,106,
+effects,asteroid_4.png,#9[56],47,46,
+effects,asteroid_5.png,#9[57],64,69,
+effects,shield_sphere.png,#1,512,512,alpha dari kecerahan; blend normal
+effects,shield_dome.png,#16,2048,1463,alpha dari kecerahan; blend normal
+effects,boss_blast_sheet.png,#12,1005,1005,sprite sheet 4x4 (16 frame)
+effects,cyan_blast_sheet.png,#24,1800,1200,sprite sheet 5x4 (20 frame), area tidak seragam
+items,pu_shield.png,#9[49] grid r0c0,65,76,
+items,pu_heart.png,#9[49] grid r0c1,66,76,
+items,pu_star.png,#9[49] grid r0c2,66,76,
+items,pu_upgrade.png,#9[49] grid r0c3,56,73,
+items,pu_energy.png,#9[49] grid r0c4,66,75,
+items,pu_shield2.png,#9[49] grid r1c0,65,76,
+items,pu_crystal.png,#9[49] grid r1c1,66,77,
+items,pu_coin.png,#9[49] grid r1c2,58,66,
+items,pu_magnet.png,#9[49] grid r1c3,54,67,
+items,pu_nuke.png,#9[49] grid r1c4,62,67,
+items,icon_r1c01.png,#2,68,71,ikon grid 10x5
+items,icon_r1c02.png,#2,68,71,ikon grid 10x5
+items,icon_r1c03.png,#2,68,71,ikon grid 10x5
+items,icon_r1c04.png,#2,68,71,ikon grid 10x5
+items,icon_r1c05.png,#2,68,71,ikon grid 10x5
+items,icon_r1c06.png,#2,68,71,ikon grid 10x5
+items,icon_r1c07.png,#2,68,71,ikon grid 10x5
+items,icon_r1c08.png,#2,68,71,ikon grid 10x5
+items,icon_r1c09.png,#2,68,71,ikon grid 10x5
+items,icon_r1c10.png,#2,68,71,ikon grid 10x5
+items,icon_r2c01.png,#2,68,71,ikon grid 10x5
+items,icon_r2c02.png,#2,68,71,ikon grid 10x5
+items,icon_r2c03.png,#2,68,71,ikon grid 10x5
+items,icon_r2c04.png,#2,68,71,ikon grid 10x5
+items,icon_r2c05.png,#2,68,71,ikon grid 10x5
+items,icon_r2c06.png,#2,68,71,ikon grid 10x5
+items,icon_r2c07.png,#2,68,71,ikon grid 10x5
+items,icon_r2c08.png,#2,68,71,ikon grid 10x5
+items,icon_r2c09.png,#2,68,71,ikon grid 10x5
+items,icon_r2c10.png,#2,68,71,ikon grid 10x5
+items,icon_r3c01.png,#2,68,71,ikon grid 10x5
+items,icon_r3c02.png,#2,68,71,ikon grid 10x5
+items,icon_r3c03.png,#2,68,71,ikon grid 10x5
+items,icon_r3c04.png,#2,68,71,ikon grid 10x5
+items,icon_r3c05.png,#2,68,71,ikon grid 10x5
+items,icon_r3c06.png,#2,68,71,ikon grid 10x5
+items,icon_r3c07.png,#2,68,71,ikon grid 10x5
+items,icon_r3c08.png,#2,68,71,ikon grid 10x5
+items,icon_r3c09.png,#2,68,71,ikon grid 10x5
+items,icon_r3c10.png,#2,68,71,ikon grid 10x5
+items,icon_r4c01.png,#2,68,70,ikon grid 10x5
+items,icon_r4c02.png,#2,68,70,ikon grid 10x5
+items,icon_r4c03.png,#2,68,70,ikon grid 10x5
+items,icon_r4c04.png,#2,68,70,ikon grid 10x5
+items,icon_r4c05.png,#2,68,70,ikon grid 10x5
+items,icon_r4c06.png,#2,68,70,ikon grid 10x5
+items,icon_r4c07.png,#2,68,70,ikon grid 10x5
+items,icon_r4c08.png,#2,68,70,ikon grid 10x5
+items,icon_r4c09.png,#2,68,70,ikon grid 10x5
+items,icon_r4c10.png,#2,68,70,ikon grid 10x5
+items,icon_r5c01.png,#2,68,69,ikon grid 10x5
+items,icon_r5c02.png,#2,68,69,ikon grid 10x5
+items,icon_r5c03.png,#2,68,69,ikon grid 10x5
+items,icon_r5c04.png,#2,68,69,ikon grid 10x5
+items,icon_r5c05.png,#2,68,69,ikon grid 10x5
+items,icon_r5c06.png,#2,68,69,ikon grid 10x5
+items,icon_r5c07.png,#2,68,69,ikon grid 10x5
+items,icon_r5c08.png,#2,68,69,ikon grid 10x5
+items,icon_r5c09.png,#2,68,69,ikon grid 10x5
+items,icon_r5c10.png,#2,68,69,ikon grid 10x5
+weapons,icon_r1c1.png,#4,128,128,ikon grid 6x3
+weapons,icon_r1c2.png,#4,128,128,ikon grid 6x3
+weapons,icon_r1c3.png,#4,128,128,ikon grid 6x3
+weapons,icon_r1c4.png,#4,128,128,ikon grid 6x3
+weapons,icon_r1c5.png,#4,128,128,ikon grid 6x3
+weapons,icon_r1c6.png,#4,128,128,ikon grid 6x3
+weapons,icon_r2c1.png,#4,128,128,ikon grid 6x3
+weapons,icon_r2c2.png,#4,128,128,ikon grid 6x3
+weapons,icon_r2c3.png,#4,128,128,ikon grid 6x3
+weapons,icon_r2c4.png,#4,128,128,ikon grid 6x3
+weapons,icon_r2c5.png,#4,128,128,ikon grid 6x3
+weapons,icon_r2c6.png,#4,128,128,ikon grid 6x3
+weapons,icon_r3c1.png,#4,128,128,ikon grid 6x3
+weapons,icon_r3c2.png,#4,128,128,ikon grid 6x3
+weapons,icon_r3c3.png,#4,128,128,ikon grid 6x3
+weapons,icon_r3c4.png,#4,128,128,ikon grid 6x3
+weapons,icon_r3c5.png,#4,128,128,ikon grid 6x3
+weapons,icon_r3c6.png,#4,128,128,ikon grid 6x3
+ui,hud_panel.png,#9[59],420,120,
+ui,banner_game_over.png,#9[62],254,158,
+ui,panel_paused.png,#9[63],205,160,
+ui,banner_stage_clear.png,#9[64],279,134,
+ui,btn_pause.png,#9[65],74,82,
+ui,menu_buttons_baked.png,#9[60],165,150,
+ui,btn_easy_hard.png,#9[61],113,102,
+ui,banner_victory.png,#6[56],254,82,
+ui,hearts.png,#6[48],171,46,
+ui,shield_bar.png,#6[49],240,48,
+ui,energy_bar_a.png,#6[57],180,44,
+ui,energy_bar_b.png,#6[58],265,45,
+ui,icon_buttons.png,#6[94],371,84,
+ui,hp_shield_bars.png,#0[88],300,99,
+ui,score_level_bars.png,#0[90],252,124,
+backgrounds,deco_earth.png,#9[53],151,154,
+backgrounds,deco_station.png,#9[54],152,197,
+backgrounds,deco_planet_blue.png,#6[66],153,158,
+backgrounds,menu_alien_planet.jpg,#22,1920,1076,resize+jpeg
+backgrounds,victory_ringed_planet.jpg,#21,1344,768,resize+jpeg
+backgrounds,wave_01_03_blue_field.jpg,#19,1920,1022,resize+jpeg
+backgrounds,wave_04_06_nebula.jpg,#14,1920,810,resize+jpeg
+backgrounds,wave_07_09_cloud.jpg,#25,1920,1080,resize+jpeg
+backgrounds,wave_10_burning_asteroid.jpg,#23,1920,1080,resize+jpeg
+backgrounds,wave_11_12_green_asteroids.jpg,#20,1920,874,resize+jpeg
+backgrounds,wave_13_14_wreck.jpg,#13,1714,964,resize+jpeg
+backgrounds,wave_15_purple_nebula.jpg,#3,1024,576,resize+jpeg

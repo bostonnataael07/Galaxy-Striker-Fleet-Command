@@ -1,0 +1,11 @@
+/nbproject/private/
+/build/
+/dist/
+*.class
+*.log
+*.tmp
+*.bak
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

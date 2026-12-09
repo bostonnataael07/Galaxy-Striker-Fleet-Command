@@ -1,0 +1,58 @@
+Simulasi bot revisi final (tools/Sim.java, seed 1, armada penuh, kebijakan 'recruit'). Bot TIDAK membaca pola boss, tidak memakai Fleet Repair/Reinforcement/Emergency Shield di tengah pertempuran: bukan prediksi pemain manusia.
+Perubahan yang diukur: peluru musuh kini melukai kapal armada (sebelumnya armada kebal peluru musuh).
+
+### A. Perilaku LAMA (tanpa perbaikan collision), tanpa perbaikan antar-wave
+-- EASY skill 0.9
+wave 10: CLEARED   32.4s  kills=6/1 lives=5 tier=PLASMA hits=5 maxE=4 maxB=77 score=60500
+wave 11: CLEARED   25.0s  kills=19/19 lives=5 tier=PLASMA hits=0 maxE=4 maxB=48 score=70260
+wave 12: CLEARED   25.6s  kills=21/21 lives=5 tier=PLASMA hits=0 maxE=5 maxB=40 score=80760
+wave 13: CLEARED   32.6s  kills=28/28 lives=5 tier=PLASMA hits=0 maxE=4 maxB=34 score=93810
+wave 14: CLEARED   31.8s  kills=30/30 lives=5 tier=PLASMA hits=0 maxE=5 maxB=48 score=107600
+wave 15: VICTORY   59.4s  kills=12/2 lives=4 tier=TRIPLE hits=9 maxE=6 maxB=176 score=132400
+-- EASY skill 0.6
+wave 10: CLEARED   30.7s  kills=6/1 lives=5 tier=PLASMA hits=7 maxE=4 maxB=73 score=60500
+wave 11: CLEARED   25.3s  kills=19/19 lives=5 tier=PLASMA hits=1 maxE=3 maxB=26 score=70260
+wave 12: CLEARED   25.9s  kills=21/21 lives=5 tier=PLASMA hits=0 maxE=4 maxB=28 score=80760
+wave 13: CLEARED   31.8s  kills=28/28 lives=5 tier=PLASMA hits=0 maxE=5 maxB=51 score=93810
+wave 14: CLEARED   32.0s  kills=30/30 lives=5 tier=PLASMA hits=0 maxE=5 maxB=43 score=107600
+wave 15: FAILED   112.8s  kills=11/2 lives=0 tier=NORMAL hits=29 maxE=7 maxB=164 score=119900
+  -> GAME OVER di wave 15
+-- EASY skill 0.4
+wave 10: CLEARED   25.6s  kills=6/1 lives=5 tier=PLASMA hits=4 maxE=4 maxB=80 score=60500
+wave 11: CLEARED   25.4s  kills=19/19 lives=5 tier=PLASMA hits=0 maxE=3 maxB=29 score=70260
+wave 12: CLEARED   25.4s  kills=21/21 lives=5 tier=PLASMA hits=0 maxE=4 maxB=34 score=80760
+wave 13: CLEARED   29.3s  kills=28/28 lives=5 tier=PLASMA hits=0 maxE=7 maxB=32 score=93810
+wave 14: CLEARED   29.2s  kills=30/30 lives=5 tier=PLASMA hits=0 maxE=4 maxB=34 score=107600
+wave 15: VICTORY   38.5s  kills=12/2 lives=5 tier=PLASMA hits=8 maxE=5 maxB=144 score=132400
+
+### B. Perilaku BARU, bot memperbaiki kapal antar-wave (opsi 'repair') - mendekati pemain yang memakai Fleet Command
+-- EASY_0.9
+wave 13: CLEARED   30.2s  kills=28/28 lives=5 tier=PLASMA hits=0 maxE=7 maxB=50 score=93810
+wave 14: CLEARED   30.5s  kills=30/30 lives=5 tier=PLASMA hits=0 maxE=4 maxB=36 score=107600
+wave 15: FAILED    82.5s  kills=5/2 lives=0 tier=NORMAL hits=22 maxE=5 maxB=143 score=109200
+  -> GAME OVER di wave 15
+-- EASY_0.6
+wave 13: CLEARED   31.3s  kills=28/28 lives=5 tier=PLASMA hits=0 maxE=5 maxB=50 score=93810
+wave 14: CLEARED   31.1s  kills=30/30 lives=5 tier=PLASMA hits=0 maxE=5 maxB=47 score=107600
+wave 15: FAILED    89.0s  kills=10/2 lives=0 tier=NORMAL hits=25 maxE=5 maxB=175 score=109900
+  -> GAME OVER di wave 15
+-- EASY_0.4
+wave 12: CLEARED   25.4s  kills=21/21 lives=5 tier=PLASMA hits=0 maxE=4 maxB=30 score=80760
+wave 13: CLEARED   29.8s  kills=28/28 lives=5 tier=PLASMA hits=0 maxE=7 maxB=32 score=93810
+wave 14: CLEARED   29.2s  kills=30/30 lives=5 tier=PLASMA hits=0 maxE=4 maxB=48 score=107600
+wave 15: VICTORY   58.9s  kills=12/2 lives=5 tier=PLASMA hits=10 maxE=5 maxB=141 score=132400
+-- HARD_0.9
+wave 8: CLEARED   32.0s  kills=16/16 lives=3 tier=PLASMA hits=0 maxE=3 maxB=33 score=39570
+wave 9: CLEARED   38.3s  kills=24/24 lives=3 tier=PLASMA hits=0 maxE=6 maxB=36 score=49800
+wave 10: FAILED    92.1s  kills=2/1 lives=0 tier=DOUBLE hits=18 maxE=3 maxB=49 score=50080
+  -> GAME OVER di wave 10
+-- HARD_0.6
+wave 8: CLEARED   32.9s  kills=16/16 lives=3 tier=TRIPLE hits=0 maxE=3 maxB=39 score=39570
+wave 9: CLEARED   41.4s  kills=24/24 lives=3 tier=PLASMA hits=2 maxE=6 maxB=52 score=49800
+wave 10: FAILED    79.5s  kills=2/1 lives=0 tier=DOUBLE hits=15 maxE=3 maxB=48 score=50080
+  -> GAME OVER di wave 10
+-- HARD_0.4
+wave 9: CLEARED   39.3s  kills=24/24 lives=3 tier=PLASMA hits=0 maxE=6 maxB=37 score=49800
+wave 10: CLEARED   84.0s  kills=6/1 lives=2 tier=TRIPLE hits=9 maxE=4 maxB=61 score=60500
+wave 11: FAILED    40.0s  kills=18/19 lives=0 tier=TRIPLE hits=7 maxE=6 maxB=53 score=64060
+  -> GAME OVER di wave 11

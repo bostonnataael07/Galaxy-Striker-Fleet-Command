@@ -1,0 +1,92 @@
+Simulasi bot pertempuran Fase 6 (tools/Sim.java; armada penuh, bot tidak memakai Fleet Repair; skill 0.9 = teliti ... 0.4 = ceroboh). Bot tidak bisa membaca pola boss, jadi hasil BUKAN prediksi pemain manusia.
+=== EASY skill=0.9
+wave 1: CLEARED 20.8s kills=10/10 lives=5 tier=NORMAL hits=0 maxE=4 maxB=20
+wave 2: CLEARED 20.4s kills=14/14 lives=5 tier=NORMAL hits=0 maxE=5 maxB=20
+wave 3: CLEARED 29.5s kills=20/20 lives=5 tier=DOUBLE hits=0 maxE=6 maxB=21
+wave 4: CLEARED 24.0s kills=19/19 lives=5 tier=TRIPLE hits=0 maxE=5 maxB=25
+wave 5: CLEARED 28.3s kills=17/17 lives=5 tier=PLASMA hits=0 maxE=7 maxB=23
+wave 6: CLEARED 29.4s kills=19/19 lives=5 tier=PLASMA hits=0 maxE=7 maxB=25
+wave 7: CLEARED 28.7s kills=21/21 lives=5 tier=PLASMA hits=0 maxE=7 maxB=22
+wave 8: CLEARED 31.3s kills=16/16 lives=5 tier=PLASMA hits=0 maxE=3 maxB=31
+wave 9: CLEARED 39.7s kills=24/24 lives=5 tier=PLASMA hits=0 maxE=6 maxB=33
+wave 10: CLEARED 32.4s kills=6/1 lives=5 tier=PLASMA hits=5 maxE=4 maxB=77
+wave 11: CLEARED 25.0s kills=19/19 lives=5 tier=PLASMA hits=0 maxE=4 maxB=48
+wave 12: CLEARED 25.6s kills=21/21 lives=5 tier=PLASMA hits=0 maxE=5 maxB=40
+wave 13: CLEARED 32.6s kills=28/28 lives=5 tier=PLASMA hits=0 maxE=4 maxB=34
+wave 14: CLEARED 31.8s kills=30/30 lives=5 tier=PLASMA hits=0 maxE=5 maxB=48
+wave 15: VICTORY 59.4s kills=12/2 lives=4 tier=TRIPLE hits=9 maxE=6 maxB=176
+=== EASY skill=0.6
+wave 1: CLEARED 21.4s kills=10/10 lives=5 tier=NORMAL hits=0 maxE=4 maxB=20
+wave 2: CLEARED 20.1s kills=14/14 lives=5 tier=NORMAL hits=0 maxE=5 maxB=19
+wave 3: CLEARED 26.9s kills=20/20 lives=5 tier=NORMAL hits=0 maxE=6 maxB=19
+wave 4: CLEARED 23.7s kills=19/19 lives=5 tier=NORMAL hits=0 maxE=5 maxB=21
+wave 5: CLEARED 28.3s kills=17/17 lives=5 tier=DOUBLE hits=0 maxE=7 maxB=21
+wave 6: CLEARED 33.1s kills=19/19 lives=5 tier=TRIPLE hits=0 maxE=7 maxB=25
+wave 7: CLEARED 30.4s kills=21/21 lives=5 tier=PLASMA hits=0 maxE=7 maxB=21
+wave 8: CLEARED 31.3s kills=16/16 lives=5 tier=PLASMA hits=0 maxE=3 maxB=28
+wave 9: CLEARED 39.7s kills=24/24 lives=5 tier=PLASMA hits=1 maxE=6 maxB=33
+wave 10: CLEARED 30.7s kills=6/1 lives=5 tier=PLASMA hits=7 maxE=4 maxB=73
+wave 11: CLEARED 25.3s kills=19/19 lives=5 tier=PLASMA hits=1 maxE=3 maxB=26
+wave 12: CLEARED 25.9s kills=21/21 lives=5 tier=PLASMA hits=0 maxE=4 maxB=28
+wave 13: CLEARED 31.8s kills=28/28 lives=5 tier=PLASMA hits=0 maxE=5 maxB=51
+wave 14: CLEARED 32.0s kills=30/30 lives=5 tier=PLASMA hits=0 maxE=5 maxB=43
+wave 15: FAILED 112.8s kills=11/2 lives=0 tier=NORMAL hits=29 maxE=7 maxB=164
+-> GAME OVER di wave 15    
+=== EASY skill=0.4
+wave 1: CLEARED 19.4s kills=10/10 lives=5 tier=NORMAL hits=0 maxE=4 maxB=20
+wave 2: CLEARED 19.9s kills=14/14 lives=5 tier=DOUBLE hits=0 maxE=5 maxB=19
+wave 3: CLEARED 26.8s kills=20/20 lives=5 tier=DOUBLE hits=0 maxE=6 maxB=22
+wave 4: CLEARED 23.6s kills=19/19 lives=5 tier=TRIPLE hits=0 maxE=5 maxB=25
+wave 5: CLEARED 28.6s kills=17/17 lives=5 tier=PLASMA hits=0 maxE=7 maxB=24
+wave 6: CLEARED 28.7s kills=19/19 lives=5 tier=PLASMA hits=0 maxE=7 maxB=21
+wave 7: CLEARED 29.0s kills=21/21 lives=5 tier=PLASMA hits=1 maxE=7 maxB=23
+wave 8: CLEARED 31.3s kills=16/16 lives=5 tier=PLASMA hits=0 maxE=3 maxB=36
+wave 9: CLEARED 36.5s kills=24/24 lives=5 tier=PLASMA hits=0 maxE=6 maxB=35
+wave 10: CLEARED 25.6s kills=6/1 lives=5 tier=PLASMA hits=4 maxE=4 maxB=80
+wave 11: CLEARED 25.4s kills=19/19 lives=5 tier=PLASMA hits=0 maxE=3 maxB=29
+wave 12: CLEARED 25.4s kills=21/21 lives=5 tier=PLASMA hits=0 maxE=4 maxB=34
+wave 13: CLEARED 29.3s kills=28/28 lives=5 tier=PLASMA hits=0 maxE=7 maxB=32
+wave 14: CLEARED 29.2s kills=30/30 lives=5 tier=PLASMA hits=0 maxE=4 maxB=34
+wave 15: VICTORY 38.5s kills=12/2 lives=5 tier=PLASMA hits=8 maxE=5 maxB=144
+=== HARD skill=0.9
+wave 1: CLEARED 23.7s kills=10/10 lives=3 tier=NORMAL hits=0 maxE=4 maxB=17
+wave 2: CLEARED 20.2s kills=14/14 lives=3 tier=DOUBLE hits=0 maxE=5 maxB=21
+wave 3: CLEARED 29.6s kills=20/20 lives=3 tier=DOUBLE hits=0 maxE=6 maxB=23
+wave 4: CLEARED 23.7s kills=19/19 lives=3 tier=DOUBLE hits=0 maxE=6 maxB=26
+wave 5: CLEARED 29.7s kills=17/17 lives=3 tier=DOUBLE hits=0 maxE=9 maxB=24
+wave 6: CLEARED 34.7s kills=19/19 lives=3 tier=DOUBLE hits=0 maxE=7 maxB=25
+wave 7: CLEARED 45.6s kills=21/21 lives=3 tier=DOUBLE hits=2 maxE=7 maxB=31
+wave 8: CLEARED 33.0s kills=16/16 lives=3 tier=TRIPLE hits=3 maxE=5 maxB=55
+wave 9: CLEARED 35.5s kills=24/24 lives=3 tier=TRIPLE hits=1 maxE=7 maxB=63
+wave 10: FAILED 117.8s kills=5/1 lives=0 tier=NORMAL hits=18 maxE=4 maxB=70
+-> GAME OVER di wave 10    
+=== HARD skill=0.6
+wave 1: CLEARED 21.0s kills=10/10 lives=3 tier=NORMAL hits=0 maxE=4 maxB=16
+wave 2: CLEARED 20.2s kills=14/14 lives=3 tier=NORMAL hits=0 maxE=5 maxB=17
+wave 3: CLEARED 30.4s kills=20/20 lives=3 tier=NORMAL hits=0 maxE=6 maxB=19
+wave 4: CLEARED 24.7s kills=19/19 lives=3 tier=DOUBLE hits=0 maxE=6 maxB=24
+wave 5: CLEARED 32.8s kills=17/17 lives=3 tier=TRIPLE hits=0 maxE=9 maxB=31
+wave 6: CLEARED 34.6s kills=19/19 lives=3 tier=TRIPLE hits=0 maxE=7 maxB=26
+wave 7: CLEARED 41.4s kills=21/21 lives=3 tier=PLASMA hits=3 maxE=8 maxB=26
+wave 8: CLEARED 37.2s kills=16/16 lives=3 tier=PLASMA hits=0 maxE=3 maxB=24
+wave 9: CLEARED 36.5s kills=24/24 lives=3 tier=PLASMA hits=3 maxE=6 maxB=52
+wave 10: CLEARED 64.6s kills=6/1 lives=1 tier=DOUBLE hits=13 maxE=4 maxB=76
+wave 11: FAILED 36.5s kills=18/19 lives=0 tier=DOUBLE hits=5 maxE=4 maxB=51
+-> GAME OVER di wave 11    
+=== HARD skill=0.4
+wave 1: CLEARED 21.9s kills=10/10 lives=3 tier=NORMAL hits=0 maxE=4 maxB=16
+wave 2: CLEARED 20.1s kills=14/14 lives=3 tier=NORMAL hits=1 maxE=5 maxB=18
+wave 3: CLEARED 27.3s kills=20/20 lives=3 tier=NORMAL hits=0 maxE=6 maxB=18
+wave 4: CLEARED 25.8s kills=19/19 lives=3 tier=DOUBLE hits=0 maxE=7 maxB=19
+wave 5: CLEARED 28.6s kills=17/17 lives=3 tier=TRIPLE hits=2 maxE=9 maxB=26
+wave 6: CLEARED 30.8s kills=19/19 lives=3 tier=TRIPLE hits=3 maxE=7 maxB=24
+wave 7: CLEARED 35.3s kills=21/21 lives=3 tier=PLASMA hits=2 maxE=7 maxB=26
+wave 8: CLEARED 37.1s kills=16/16 lives=3 tier=PLASMA hits=0 maxE=3 maxB=27
+wave 9: CLEARED 39.2s kills=24/24 lives=3 tier=PLASMA hits=1 maxE=6 maxB=53
+wave 10: CLEARED 54.1s kills=6/1 lives=2 tier=TRIPLE hits=7 maxE=4 maxB=71
+wave 11: CLEARED 30.3s kills=19/19 lives=2 tier=TRIPLE hits=2 maxE=4 maxB=48
+wave 12: CLEARED 26.3s kills=21/21 lives=2 tier=PLASMA hits=2 maxE=4 maxB=43
+wave 13: CLEARED 42.9s kills=28/28 lives=2 tier=PLASMA hits=7 maxE=7 maxB=54
+wave 14: CLEARED 55.4s kills=30/30 lives=1 tier=TRIPLE hits=5 maxE=6 maxB=46
+wave 15: FAILED 11.7s kills=0/2 lives=0 tier=TRIPLE hits=1 maxE=1 maxB=35
+-> GAME OVER di wave 15    
